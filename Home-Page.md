@@ -1,5 +1,3 @@
-# Current project status
-
 At the moment, there are two version of zroya:
 - zroya v0.1.3 (refered as zroya or zroya1)
 - zroya v0.2.0 (refered as zroya2)
